@@ -119,7 +119,7 @@ Run `npm run build` locally to check the static app build. The Vercel API functi
 
 For a local frontend preview, run `npm install` and then `npm run dev`. To test Gemini locally as well, link the folder to Vercel, pull the environment variables with `vercel env pull .env.local`, and run `vercel dev`.
 
-> **Key safety:** Never put `GEMINI_API_KEY` in `App.js`, a `VITE_` variable, or other browser code. Vercel keeps it server-side and `api/gemini.js` uses it when forwarding requests. A previously hardcoded key was exposed in the client source; revoke it in Google AI Studio and use a newly generated key in Vercel. Removing it from the current file does not erase it from Git history. Set a usage quota/restriction before sharing because the public AI endpoint can be called by visitors.
+> **Key safety:** Never put `GEMINI_API_KEY` in `App.jsx`, a `VITE_` variable, or other browser code. Vercel keeps it server-side and `api/gemini.js` uses it when forwarding requests. A previously hardcoded key was exposed in the client source; revoke it in Google AI Studio and use a newly generated key in Vercel. Removing it from the current file does not erase it from Git history. Set a usage quota/restriction before sharing because the public AI endpoint can be called by visitors.
 
 ---
 
@@ -131,7 +131,7 @@ The app's AI features use the server-side Vercel function. To enable them:
 2. In Vercel, open the project's **Settings → Environment Variables** and add `GEMINI_API_KEY`. Optionally add `GEMINI_MODEL`; otherwise it defaults to `gemini-3.5-flash-lite`.
 3. Apply the variables to Production and redeploy. App creation, improvements, and Ask AI will use the key through the server-side function. No key is required to view or use local starter apps.
 
-Never add the key to `App.js`, `VITE_` variables, or GitHub. Set provider-side API restrictions and usage quotas before sharing the public link.
+Never add the key to `App.jsx`, `VITE_` variables, or GitHub. Set provider-side API restrictions and usage quotas before sharing the public link.
 
 ---
 
@@ -182,7 +182,7 @@ index.html
 src/
 ├── main.jsx                Vite/React browser entry point
 └── styles.css              Browser base styles
-App.js                      App UI, validator, formula engine and local starters
+App.jsx                     App UI, validator, formula engine and local starters
 api/gemini.js               Server-side Gemini proxy
 vite.config.js              React plugin and React Native Web alias
 vercel.json                 Vercel build configuration
