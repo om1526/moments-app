@@ -17,7 +17,7 @@ No code. No account. No cloud library.
 
 <br/>
 
-[**▶ View the app**](#https://moments-app-nje9.vercel.app) &nbsp;·&nbsp;
+[**▶ View the app**](https://moments-app-nje9.vercel.app) &nbsp;·&nbsp;
 [**✨ Features**](#-what-you-can-do) &nbsp;·&nbsp;
 [**🛡️ Why it's safe**](#%EF%B8%8F-why-moment-is-safe-by-design) &nbsp;·&nbsp;
 [**🎤 Pitch**](#-the-pitch)
